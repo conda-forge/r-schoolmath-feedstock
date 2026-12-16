@@ -3,7 +3,7 @@
 
 package:
   name: r-schoolmath
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f782878e4fca577fdf353ea4954dfab04b34de09b0b8e482971918873aded3ea
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
